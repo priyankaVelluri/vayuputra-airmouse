@@ -1,0 +1,9 @@
+{
+  "name": "vayuputra-airmouse",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix gcs/frontend run dev",
+    "build": "npm --prefix gcs/frontend run build",
+    "preview": "npm --prefix gcs/frontend run preview"
+  }
+}

@@ -1,0 +1,32 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+
+# Build artifacts & ROS 2 workspace outputs
+dist/
+.vite/
+build/
+install/
+log/
+*.log
+
+# Model weights & temporary outputs
+*.pt
+*.onnx
+runs/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
